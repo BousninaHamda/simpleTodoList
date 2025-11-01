@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  background: #f5f5f5;
+}
+
+.container {
+  width: 350px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+}
+.todo-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #888;
+  border-radius: 5px;
+}
+.todo-input button {
+  padding: 8px 15px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+.filter-btn {
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  background: #ddd;
+  border-radius: 5px;
+}
+.filter-btn.active {
+  background: #0066ff;
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+.task.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions button {
+  margin-left: 5px;
+  padding: 3px 6px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.edit {
+  background: orange;
+  color: #fff;
+}
+.delete {
+  background: red;
+  color: #fff;
+}
+.complete {
+  background: green;
+  color: white;
+}
